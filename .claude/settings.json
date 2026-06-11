@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(BASE=\"/Users/dhanush/Desktop/Projects/LLM gateway\" && mkdir -p \"$BASE/app/models\" \"$BASE/app/providers\" \"$BASE/app/cache\" \"$BASE/app/router\" \"$BASE/app/circuit_breaker\" \"$BASE/app/logging\" \"$BASE/app/metrics\" \"$BASE/tests\" \"$BASE/load_tests\" \"$BASE/docker\" \"$BASE/scripts\" \"$BASE/.github/workflows\")",
+      "Bash(gh auth *)"
+    ],
+    "additionalDirectories": [
+      "/Users/dhanush/Desktop/Projects/LLM gateway/app"
+    ]
+  }
+}
